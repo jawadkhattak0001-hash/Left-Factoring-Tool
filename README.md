@@ -1,45 +1,41 @@
-# 🛠️ Left Factoring Tool
+<div align="center">
 
-A clean, interactive Python desktop application built with `Tkinter` to eliminate **Left Factoring** from Context-Free Grammars (CFG) for Compiler Construction.
+# ⚙️ Left Factoring Tool
+### A Modern Python Application for Compiler Construction
+
+[![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
+[![GUI](https://img.shields.io/badge/GUI-Tkinter-orange.svg)](https://docs.python.org/3/library/tkinter.html)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+</div>
 
 ---
 
-## ✨ Features
+## 📖 About The Project
+The **Left Factoring Tool** is a lightweight and interactive desktop application designed to help Computer Science students and developers eliminate **Left Factoring** ambiguities from Context-Free Grammars (CFG). Built using Python and Tkinter, it provides a clean graphical interface for fast grammar simplification.
 
-* **Grammar Simplification:** Automatically detects and removes left-factored ambiguities from production rules.
-* **User-Friendly GUI:** Simple and intuitive graphical user interface built using Python's `tkinter`.
-* **Real-time Processing:** Quick parsing and instant display of factored grammar productions.
-* **Lightweight & Fast:** No heavy external dependencies required; runs purely on built-in Python libraries.
+---
+
+## ✨ Key Features
+
+* 🚀 **Automated Simplification:** Instantly detects and removes left-factored rules from grammar productions.
+* 🖥️ **Intuitive GUI:** Clean, user-friendly graphical interface built with Python's native `tkinter`.
+* ⚡ **Lightning Fast:** Lightweight execution with zero heavy external dependencies.
+* 🛠️ **Real-time Parsing:** Provides quick feedback and clean output formatting.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Language:** Python
+* **GUI Framework:** Tkinter
+* **Domain:** Compiler Construction
 
 ---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-Make sure you have **Python** installed on your system (Python 3.x recommended).
-
-### Installation & Running
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/jawadkhattak0001-hash/Left-Factoring-Tool.git](https://github.com/jawadkhattak0001-hash/Left-Factoring-Tool.git)
-Navigate to the project directory:
-
-Bash
-cd Left-Factoring-Tool
-Run the application:
-
-Bash
-python main.py
-💻 Tech Stack
-Language: Python
-
-GUI Framework: Tkinter
-
-Domain: Compiler Construction
-
-🤝 Contributing
-Contributions, issues, and feature requests are welcome
-
-
----
+Make sure you have Python installed on your system:
+```bash
+python --version
