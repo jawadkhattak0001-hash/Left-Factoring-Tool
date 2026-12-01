@@ -32,6 +32,24 @@ The **Left Factoring Tool** is a lightweight and interactive desktop application
 * **Domain:** Compiler Construction
 
 ---
+Installation & Running
+Clone the repository:
+
+Bash
+git clone [https://github.com/jawadkhattak0001-hash/Left-Factoring-Tool.git](https://github.com/jawadkhattak0001-hash/Left-Factoring-Tool.git)
+Navigate to the project directory:
+
+Bash
+cd Left-Factoring-Tool
+Run the application:
+
+Bash
+python main.py
+🤝 Contributing
+Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
+
+📝 License
+Distributed under the MIT License. See LICENSE for more information.
 
 ## 🚀 Getting Started
 
