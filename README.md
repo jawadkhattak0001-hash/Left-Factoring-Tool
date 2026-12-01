@@ -131,12 +131,7 @@ BS Computer Science Graduate
 Pakistan
 
 - GitHub: https://github.com/jawadkhattak0001-hash
-  ⭐ If you find this project useful for learning Compiler Construction, consider giving this repository a star!
-
-Developed as an academic project for the Compiler Construction course.
-
 ---
-
 ⭐ If you find this project useful for learning Compiler Construction, consider giving this repository a star!
 
 **Developed as an academic project for the Compiler Construction course.**
